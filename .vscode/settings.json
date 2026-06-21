@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "C:\\Users\\lucas\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "python.terminal.activateEnvInSelectedTerminal": true,
+    "python.analysis.extraPaths": [
+        "C:\\Users\\lucas\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+    ]
+}
